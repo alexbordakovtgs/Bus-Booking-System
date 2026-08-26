@@ -1,0 +1,4 @@
+BK0001, alex, 02, PN to AKL, bunks=1, seats=1, cost=$75.00
+BK0002, alex, 02, PN to AKL, bunks=1, seats=1, cost=$75.00
+BK0001, ττϋ, 22, PN to AKL, bunks=0, seats=9, cost=$225.00
+BK0003, Alex, 0204586655, PN to AKL, bunks=2, seats=3, cost=$175.00
